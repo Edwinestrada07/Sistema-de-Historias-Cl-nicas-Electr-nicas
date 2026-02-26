@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Sistema HCE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white shadow-lg rounded-lg p-8 w-full max-w-md">
+
+        <div class="text-center mb-6">
+
+            <i class="fa fa-hospital text-blue-600 text-5xl mb-3"></i>
+
+            <h2 class="text-2xl font-bold text-gray-700">
+                Sistema de Historias Clínicas
+            </h2>
+
+            <a href="menu_principal.html" class="text-red-500 text-xl mt-2 hover:underline">
+                Iniciar sesión (Pantalla solo de prueba, no funcional clic aquí)
+            </a>
+
+        </div>
+
+        <form class="space-y-4">
+
+            <div>
+                <label class="text-sm text-gray-600">Usuario</label>
+
+                <div class="flex items-center border rounded px-3 py-2 mt-1">
+                    <i class="fa fa-user text-gray-400 mr-2"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Ingrese su usuario"
+                        class="w-full outline-none text-sm"
+                    />
+                </div>
+            </div>
+
+            <div>
+                <label class="text-sm text-gray-600">Contraseña</label>
+
+                <div class="flex items-center border rounded px-3 py-2 mt-1">
+                    <i class="fa fa-lock text-gray-400 mr-2"></i>
+
+                    <input
+                        type="password"
+                        placeholder="Ingrese su contraseña"
+                        class="w-full outline-none text-sm"
+                    />
+                </div>
+            </div>
+
+            <button
+                class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition"
+            >
+                Iniciar Sesión
+            </button>
+
+
+            <div class="text-center">
+
+                <a href="signup.html"
+                    class="text-blue-600 text-sm hover:underline"
+                >
+                    Registrar nuevo usuario
+                </a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

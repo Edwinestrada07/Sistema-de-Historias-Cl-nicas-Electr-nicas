@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Usuario - Sistema HCE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white shadow-lg rounded-lg p-8 w-full max-w-lg">
+
+        <div class="text-center mb-6">
+
+            <i class="fa fa-user-plus text-green-600 text-5xl mb-3"></i>
+
+            <h2 class="text-2xl font-bold text-gray-700">
+                Registro de Usuario
+            </h2>
+
+            <p class="text-gray-500 text-sm">
+                Crear una nueva cuenta
+            </p>
+
+        </div>
+
+        <form class="space-y-4">
+
+            <div>
+
+                <label class="text-sm text-gray-600">
+                    Nombre completo
+                </label>
+
+                <input
+                    type="text"
+                    class="w-full border rounded px-3 py-2 mt-1 text-sm"
+                    placeholder="Ingrese nombre completo"
+                />
+
+            </div>
+
+            <div>
+
+                <label class="text-sm text-gray-600">
+                    Correo electrónico
+                </label>
+
+                <input
+                    type="email"
+                    class="w-full border rounded px-3 py-2 mt-1 text-sm"
+                    placeholder="Ingrese correo"
+                />
+
+            </div>
+
+            <div>
+
+                <label class="text-sm text-gray-600">
+                    Usuario
+                </label>
+
+                <input
+                    type="text"
+                    class="w-full border rounded px-3 py-2 mt-1 text-sm"
+                    placeholder="Ingrese usuario"
+                />
+
+            </div>
+
+            <div>
+
+                <label class="text-sm text-gray-600">
+                    Contraseña
+                </label>
+
+                <input
+                    type="password"
+                    class="w-full border rounded px-3 py-2 mt-1 text-sm"
+                    placeholder="Ingrese contraseña"
+                />
+
+            </div>
+
+            <div>
+
+                <label class="text-sm text-gray-600">
+                    Confirmar contraseña
+                </label>
+
+                <input
+                    type="password"
+                    class="w-full border rounded px-3 py-2 mt-1 text-sm"
+                    placeholder="Confirmar contraseña"
+                />
+
+            </div>
+
+            <div>
+
+                <label class="text-sm text-gray-600">
+                    Rol
+                </label>
+
+                <select class="w-full border rounded px-3 py-2 mt-1 text-sm">
+
+                    <option>Seleccionar Rol</option>
+                    <option>Administrador</option>
+                    <option>Médico</option>
+                    <option>Enfermero</option>
+                    <option>Laboratorio</option>
+                    <option>Recepción</option>
+
+                </select>
+
+            </div>
+
+            <button class="w-full bg-green-600 text-white py-2 rounded hover:bg-green-700">
+                Registrar Usuario
+            </button>
+
+            <div class="text-center">
+
+                <a href="login.html" class="text-blue-600 text-sm hover:underline">
+                    olver al Login
+                </a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Historias Clínicas Electrónicas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white flex justify-between items-center px-6 py-4 shadow-md">
+        <h1 class="text-xl font-semibold">
+            Sistema de Historias Clínicas Electrónicas
+        </h1>
+
+        <div class="flex items-center gap-4">
+            <span class="text-sm">
+                Usuario: <span class="font-semibold underline">Nombre de Usuario (Rol)</span>
+            </span>
+            <a href="login.html" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-md text-sm">
+                Cerrar Sesión
+            </a>
+        </div>
+    </header>
+
+    <div class="flex">
+
+        <!-- SIDEBAR -->
+        <aside class="w-64 bg-white shadow-md min-h-screen p-6">
+            <nav class="space-y-6 text-gray-700">
+
+                <a href="menu_principal.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-home"></i>
+                    <span>Inicio</span>
+                </a>
+
+                <a href="gestion_usuario.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-users"></i>
+                    <span>Usuarios</span>
+                </a>
+
+                <a href="gestion_paciente.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-user-injured"></i>
+                    <span>Pacientes</span>
+                </a>
+
+                <a href="gestion_citas.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Citas Médicas</span>
+                </a>
+
+                <a href="historiaClinica_paciente.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-notes-medical"></i>
+                    <span>Historia Clínica</span>
+                </a>
+
+                <a href="resultado_laboratorio.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-flask"></i>
+                    <span>Resultados de Laboratorio</span>
+                </a>
+
+                <a href="reporte_admistracion.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Reportes</span>
+                </a>
+
+                <a href="configuracion.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-cog"></i>
+                    <span>Configuración</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="flex-1 p-10">
+            
+            <h2 class="text-2xl font-semibold text-gray-800 mb-8">
+                Módulos Principales
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Card -->
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="menu_principal.html">
+                        <i class="fas fa-home text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Inicio</h3>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="gestion_usuario.html">
+                        <i class="fas fa-users text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Usuarios</h3>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="gestion_paciente.html">
+                        <i class="fas fa-user-injured text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Pacientes</h3>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="gestion_citas.html">
+                        <i class="fas fa-calendar-alt text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Citas Médicas</h3>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="historiaClinica_paciente.html">
+                        <i class="fas fa-notes-medical text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Historia Clínica</h3>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="resultado_laboratorio.html">
+                        <i class="fas fa-flask text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Resultados de Laboratorio</h3>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="reporte_admistracion.html">
+                        <i class="fas fa-chart-bar text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Reportes</h3>
+                    </a>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition p-8 text-center cursor-pointer">
+                    <a href="configuracion.html">
+                        <i class="fas fa-cog text-blue-600 text-4xl mb-4"></i>
+                        <h3 class="font-medium text-gray-700">Configuración</h3>
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

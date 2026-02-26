@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Pacientes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white flex justify-between items-center px-6 py-4 shadow-md">
+        <h1 class="text-xl font-semibold">
+            Sistema de Historias Clínicas Electrónicas
+        </h1>
+
+        <div class="flex items-center gap-4">
+            <span class="text-sm">
+                Usuario: <span class="font-semibold underline">Nombre de Usuario (Rol)</span>
+            </span>
+            <a href="login.html" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-md text-sm">
+                Cerrar Sesión
+            </a>
+        </div>
+    </header>
+
+    <div class="flex">
+
+        <!-- SIDEBAR -->
+        <aside class="w-64 bg-white shadow-md min-h-screen p-6">
+            <nav class="space-y-6 text-gray-700">
+
+                <a href="menu_principal.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-home"></i>
+                    <span>Inicio</span>
+                </a>
+
+                <a href="gestion_usuario.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-users"></i>
+                    <span>Usuarios</span>
+                </a>
+
+                <a href="gestion_paciente.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-user-injured"></i>
+                    <span>Pacientes</span>
+                </a>
+
+                <a href="gestion_citas.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Citas Médicas</span>
+                </a>
+
+                <a href="historiaClinica_paciente.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-notes-medical"></i>
+                    <span>Historia Clínica</span>
+                </a>
+
+                <a href="resultado_laboratorio.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-flask"></i>
+                    <span>Resultados de Laboratorio</span>
+                </a>
+
+                <a href="reporte_admistracion.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Reportes</span>
+                </a>
+
+                <a href="configuracion.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-cog"></i>
+                    <span>Configuración</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="flex-1 p-10">
+
+            <h2 class="text-2xl font-semibold text-gray-800 mb-6">
+                Gestión de Pacientes
+            </h2>
+
+            <!-- BUSCADOR + BOTÓN -->
+            <div class="flex justify-between items-center mb-6">
+
+                <div class="flex gap-4">
+                    <input 
+                        type="text"
+                        placeholder="Buscar por nombre, documento o teléfono"
+                        class="w-96 px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    >
+
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md flex items-center gap-2">
+                        <i class="fas fa-search"></i>
+                        Buscar
+                    </button>
+                </div>
+
+                <button class="bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-md flex items-center gap-2">
+                    <a href="registrar_paciente.html">
+                        <i class="fas fa-user-plus"></i>
+                        Registrar Paciente
+                    </a>
+                </button>
+
+            </div>
+
+            <!-- TABLA -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <table class="min-w-full text-sm text-left">
+                    <thead class="bg-gray-200 text-gray-600 uppercase text-xs">
+                        <tr>
+                            <th class="px-6 py-3">Documento</th>
+                            <th class="px-6 py-3">Nombre Completo</th>
+                            <th class="px-6 py-3">Fecha de Nacimiento</th>
+                            <th class="px-6 py-3">Teléfono</th>
+                            <th class="px-6 py-3">Estado</th>
+                            <th class="px-6 py-3">Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="divide-y">
+
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4">12345678</td>
+                            <td class="px-6 py-4">Edwin Andrés Estrada Muñoz</td>
+                            <td class="px-6 py-4">15/05/1980</td>
+                            <td class="px-6 py-4">555-1234</td>
+                            <td class="px-6 py-4">
+                                <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs">Activo</span>
+                            </td>
+                            <td class="px-6 py-4 flex gap-4 text-gray-600">
+                                <i class="fas fa-eye cursor-pointer hover:text-blue-600"></i>
+                                <i class="fas fa-edit cursor-pointer hover:text-yellow-600"></i>
+                                <i class="fas fa-trash cursor-pointer hover:text-red-600"></i>
+                            </td>
+                        </tr>
+
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4">87654321</td>
+                            <td class="px-6 py-4">Blanca María López Fernández</td>
+                            <td class="px-6 py-4">20/11/1992</td>
+                            <td class="px-6 py-4">555-5678</td>
+                            <td class="px-6 py-4">
+                                <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs">Activo</span>
+                            </td>
+                            <td class="px-6 py-4 flex gap-4 text-gray-600">
+                                <i class="fas fa-eye cursor-pointer hover:text-blue-600"></i>
+                                <i class="fas fa-edit cursor-pointer hover:text-yellow-600"></i>
+                                <i class="fas fa-trash cursor-pointer hover:text-red-600"></i>
+                            </td>
+                        </tr>
+
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4">98765432</td>
+                            <td class="px-6 py-4">Carlos Ruiz Sánchez</td>
+                            <td class="px-6 py-4">01/03/1975</td>
+                            <td class="px-6 py-4">555-9012</td>
+                            <td class="px-6 py-4">
+                                <span class="bg-red-100 text-red-700 px-2 py-1 rounded-full text-xs">Inactivo</span>
+                            </td>
+                            <td class="px-6 py-4 flex gap-4 text-gray-600">
+                                <i class="fas fa-eye cursor-pointer hover:text-blue-600"></i>
+                                <i class="fas fa-edit cursor-pointer hover:text-yellow-600"></i>
+                                <i class="fas fa-trash cursor-pointer hover:text-red-600"></i>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

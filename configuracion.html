@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seguridad - Roles y Permisos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white flex justify-between items-center px-6 py-4 shadow-md">
+        <h1 class="text-xl font-semibold">
+            Sistema de Historias Clínicas Electrónicas
+        </h1>
+
+        <div class="flex items-center gap-4">
+            <span class="text-sm">
+                Usuario: <span class="font-semibold underline">Nombre de Usuario (Rol)</span>
+            </span>
+            <a href="login.html" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-md text-sm">
+                Cerrar Sesión
+            </a>
+        </div>
+    </header>
+
+    <div class="flex">
+
+        <!-- SIDEBAR -->
+        <aside class="w-64 bg-white shadow-md min-h-screen p-6">
+            <nav class="space-y-6 text-gray-700">
+
+                <a href="menu_principal.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-home"></i>
+                    <span>Inicio</span>
+                </a>
+
+                <a href="gestion_usuario.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-users"></i>
+                    <span>Usuarios</span>
+                </a>
+
+                <a href="gestion_paciente.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-user-injured"></i>
+                    <span>Pacientes</span>
+                </a>
+
+                <a href="gestion_citas.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Citas Médicas</span>
+                </a>
+
+                <a href="historiaClinica_paciente.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-notes-medical"></i>
+                    <span>Historia Clínica</span>
+                </a>
+
+                <a href="resultado_laboratorio.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-flask"></i>
+                    <span>Resultados de Laboratorio</span>
+                </a>
+
+                <a href="reporte_admistracion.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Reportes</span>
+                </a>
+
+                <a href="configuracion.html" class="flex items-center gap-3 hover:text-blue-600">
+                    <i class="fas fa-cog"></i>
+                    <span>Configuración</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="flex-1 p-6 space-y-6">
+
+            <h1 class="text-2xl font-bold text-gray-700">
+                Administración de Seguridad
+            </h1>
+
+            <!-- GESTIÓN DE USUARIOS -->
+            <div class="bg-white p-5 rounded-lg shadow border">
+
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="font-semibold text-gray-700">Usuarios del Sistema</h2>
+
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded text-sm hover:bg-blue-700">
+                        <a href="gestion_usuario.html">
+                            <i class="fa fa-user-plus mr-2"></i>
+                            <span>Registrar Nuevo Usuario</span>
+                        </a>
+                    </button>
+                </div>
+
+                <table class="w-full text-sm border">
+
+                    <thead class="bg-gray-200 text-gray-700">
+                        <tr>
+                            <th class="border p-2 text-left">Usuario</th>
+                            <th class="border p-2 text-left">Nombre</th>
+                            <th class="border p-2 text-left">Rol</th>
+                            <th class="border p-2 text-left">Estado</th>
+                            <th class="border p-2 text-left">Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td class="border p-2">admin</td>
+                            <td class="border p-2">Carlos López</td>
+                            <td class="border p-2">Administrador</td>
+                            <td class="border p-2 text-green-600 font-medium">Activo</td>
+                            <td class="border p-2 space-x-2">
+                                <button class="bg-blue-600 text-white px-2 py-1 rounded text-xs">Editar</button>
+                                <button class="bg-yellow-500 text-white px-2 py-1 rounded text-xs">Cambiar Rol</button>
+                                <button class="bg-red-600 text-white px-2 py-1 rounded text-xs">Desactivar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="border p-2">doctor1</td>
+                            <td class="border p-2">Dra. María Gómez</td>
+                            <td class="border p-2">Médico</td>
+                            <td class="border p-2 text-green-600 font-medium">Activo</td>
+                            <td class="border p-2 space-x-2">
+                                <button class="bg-blue-600 text-white px-2 py-1 rounded text-xs">Editar</button>
+                                <button class="bg-yellow-500 text-white px-2 py-1 rounded text-xs">Cambiar Rol</button>
+                                <button class="bg-red-600 text-white px-2 py-1 rounded text-xs">Desactivar</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- GESTIÓN DE ROLES -->
+            <div class="bg-white p-5 rounded-lg shadow border">
+
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="font-semibold text-gray-700">Gestión de Roles</h2>
+
+                    <button class="bg-green-600 text-white px-4 py-2 rounded text-sm hover:bg-green-700">
+                        <i class="fa fa-plus mr-2"></i>Nuevo Rol
+                    </button>
+                </div>
+
+                <table class="w-full text-sm border">
+
+                    <thead class="bg-gray-200 text-gray-700">
+                        <tr>
+                            <th class="border p-2 text-left">Rol</th>
+                            <th class="border p-2 text-left">Descripción</th>
+                            <th class="border p-2 text-left">Permisos</th>
+                            <th class="border p-2 text-left">Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td class="border p-2">Administrador</td>
+                            <td class="border p-2">Acceso total al sistema</td>
+                            <td class="border p-2">Todos</td>
+                            <td class="border p-2 space-x-2">
+                                <button class="bg-blue-600 text-white px-2 py-1 rounded text-xs">Editar</button>
+                                <button class="bg-red-600 text-white px-2 py-1 rounded text-xs">Eliminar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="border p-2">Médico</td>
+                            <td class="border p-2">Gestión clínica y citas</td>
+                            <td class="border p-2">Citas, Historia Clínica</td>
+                            <td class="border p-2 space-x-2">
+                                <button class="bg-blue-600 text-white px-2 py-1 rounded text-xs">Editar</button>
+                                <button class="bg-red-600 text-white px-2 py-1 rounded text-xs">Eliminar</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- ASIGNACIÓN DE PERMISOS -->
+            <div class="bg-white p-5 rounded-lg shadow border">
+
+                <h2 class="font-semibold text-gray-700 mb-4">
+                    Asignación de Permisos por Módulo
+                </h2>
+
+                <div class="grid grid-cols-3 gap-6 text-sm">
+
+                    <!-- PACIENTES -->
+                    <div class="border p-4 rounded bg-gray-50">
+                        <h3 class="font-semibold mb-3">Gestión de Pacientes</h3>
+
+                        <label class="block"><input type="checkbox" class="mr-2">Ver</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Crear</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Editar</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Eliminar</label>
+                    </div>
+
+                    <!-- CITAS -->
+                    <div class="border p-4 rounded bg-gray-50">
+                        <h3 class="font-semibold mb-3">Citas Médicas</h3>
+
+                        <label class="block"><input type="checkbox" class="mr-2">Ver</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Agendar</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Modificar</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Cancelar</label>
+                    </div>
+
+                    <!-- REPORTES -->
+                    <div class="border p-4 rounded bg-gray-50">
+                        <h3 class="font-semibold mb-3">Reportes</h3>
+
+                        <label class="block"><input type="checkbox" class="mr-2">Ver</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Exportar</label>
+                        <label class="block"><input type="checkbox" class="mr-2">Administrar</label>
+                    </div>
+                </div>
+
+
+                <div class="flex justify-end mt-6">
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">
+                        Guardar Cambios
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
