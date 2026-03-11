@@ -51,3 +51,45 @@ Cada rol tiene permisos específicos dentro del sistema.
 ---
 
 ## 📁 Estructura del proyecto
+
+HCE/
+│
+├── frontend/
+│ ├── login.html
+│ ├── registro.html
+│ ├── dashboard.html
+│ ├── usuarios.html
+│ ├── pacientes.html
+│ ├── citas.html
+│ ├── laboratorio.html
+│ └── reportes.html
+│
+├── backend/
+│ ├── controllers/
+│ ├── services/
+│ ├── models/
+│ └── routes/
+│
+├── database/
+│ └── schema.sql
+│
+└── README.md
+
+
+---
+
+## 🔐 Funcionalidades de seguridad
+
+- Autenticación de usuarios
+- Control de acceso por roles
+- Protección de datos clínicos
+- Gestión de sesiones
+
+---
+
+## 🚀 Instalación
+
+### 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/tuusuario/hce-system.git
