@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Prescripción de Medicamentos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white flex justify-between items-center px-6 py-4 shadow-md">
+        <h1 class="text-xl font-semibold">
+            Sistema de Historias Clínicas Electrónicas
+        </h1>
+
+        <div class="flex items-center gap-4">
+            <span class="text-sm">
+                Usuario: <span class="font-semibold underline">Nombre de Usuario (Rol)</span>
+            </span>
+            <a href="login.html" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-md text-sm">
+                Cerrar Sesión
+            </a>
+        </div>
+    </header>
+
+    <div class="mx-auto bg-white p-8 rounded shadow">
+
+        <h1 class="text-2xl font-bold mb-6">Generar Receta Médica</h1>
+
+        <div class="grid grid-cols-2 gap-4">
+
+            <input class="border p-2 rounded" placeholder="Paciente">
+            <input class="border p-2 rounded" placeholder="Médico">
+
+            <input class="border p-2 rounded" placeholder="Medicamento">
+            <input class="border p-2 rounded" placeholder="Dosis">
+
+            <input class="border p-2 rounded" placeholder="Frecuencia">
+            <input class="border p-2 rounded" placeholder="Duración del tratamiento">
+
+        </div>
+
+        <div class="mt-4">
+
+            <label class="font-semibold">Observaciones</label>
+
+            <textarea class="w-full border p-3 rounded h-24"></textarea>
+
+        </div>
+
+        <div class="mt-6 flex gap-4">
+
+            <button class="bg-green-600 text-white px-5 py-2 rounded">
+                Generar Receta
+            </button>
+
+            <button class="bg-gray-700 text-white px-5 py-2 rounded">
+                Descargar PDF
+            </button>
+
+            <a href="historiaClinica_paciente.html" class="bg-blue-500 text-white px-5 py-2 rounded">
+                Volver a Historia Clínica
+            </a>
+
+        </div>
+    </div>
+</body>
+</html>

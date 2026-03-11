@@ -116,10 +116,6 @@
                     <h2 class="font-semibold text-gray-700">
                         Registrar Resultado
                     </h2>
-
-                    <button class="bg-green-600 text-white px-4 py-2 rounded text-sm hover:bg-green-700">
-                        <i class="fa fa-plus mr-2"></i>Nuevo Resultado
-                    </button>
                 </div>
 
                 <div class="grid grid-cols-2 gap-4">
@@ -143,15 +139,39 @@
 
                     <textarea
                         class="col-span-2 border rounded px-3 py-2 text-sm h-24"
-                        placeholder="Observaciones o resultados detallados">
+                        placeholder="Ingrese el resultado del examen o interpretación médica">
                     </textarea>
                 </div>
 
                 <div class="flex justify-end mt-4">
-                    <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">
-                        Guardar Resultado
+                    <button class="bg-green-500 text-white px-4 py-2 rounded text-sm hover:bg-green-600">
+                        Guardar Resultados
                     </button>
                 </div>
+            </div>
+
+            <div class="mt-4">
+
+                <label class="font-semibold block mb-2">
+                    Adjuntar Archivo (PDF / Imagen)
+                </label>
+
+                <input
+                    type="file"
+                    class="w-full border p-2 rounded bg-white"
+                >
+            </div>
+
+            <div class="mt-6 flex gap-4">
+
+                <button class="bg-green-600 text-white px-6 py-2 rounded">
+                    Guardar Resultado
+                </button>
+
+                <button class="bg-blue-600 text-white px-6 py-2 rounded">
+                    Publicar Resultado
+                </button>
+
             </div>
 
             <!-- TABLA DE RESULTADOS -->

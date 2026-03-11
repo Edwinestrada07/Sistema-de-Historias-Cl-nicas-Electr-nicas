@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Signos Vitales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white flex justify-between items-center px-6 py-4 shadow-md">
+        <h1 class="text-xl font-semibold">
+            Sistema de Historias Clínicas Electrónicas
+        </h1>
+
+        <div class="flex items-center gap-4">
+            <span class="text-sm">
+                Usuario: <span class="font-semibold underline">Nombre de Usuario (Rol)</span>
+            </span>
+            <a href="login.html" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-md text-sm">
+                Cerrar Sesión
+            </a>
+        </div>
+    </header>
+
+    <div class="mx-auto bg-white p-8 rounded shadow">
+
+        <h1 class="text-2xl font-bold mb-6">Registro de Signos Vitales</h1>
+
+        <div class="grid grid-cols-2 gap-4">
+
+            <input class="border p-2 rounded" placeholder="Paciente">
+
+            <input type="date" class="border p-2 rounded">
+
+            <input class="border p-2 rounded" placeholder="Temperatura">
+
+            <input class="border p-2 rounded" placeholder="Presión Arterial">
+
+            <input class="border p-2 rounded" placeholder="Frecuencia Cardiaca">
+
+            <input class="border p-2 rounded" placeholder="Saturación de Oxígeno">
+
+            <input class="border p-2 rounded" placeholder="Peso">
+
+            <input class="border p-2 rounded" placeholder="Estatura">
+
+        </div>
+
+        <div class="mt-4">
+
+            <label class="font-semibold">Observaciones</label>
+
+            <textarea class="w-full border p-3 rounded h-24"></textarea>
+
+        </div>
+
+        <button class="mt-6 bg-green-500 text-white px-6 py-2 rounded">
+            Registrar Signos
+        </button>
+
+        <a href="historiaClinica_paciente.html" class="bg-blue-500 text-white px-5 py-2 rounded">
+            Volver a Historia Clínica
+        </a>
+    </div>
+</body>
+</html>

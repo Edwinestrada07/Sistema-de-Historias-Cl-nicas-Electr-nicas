@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evolución Médica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white flex justify-between items-center px-6 py-4 shadow-md">
+        <h1 class="text-xl font-semibold">
+            Sistema de Historias Clínicas Electrónicas
+        </h1>
+
+        <div class="flex items-center gap-4">
+            <span class="text-sm">
+                Usuario: <span class="font-semibold underline">Nombre de Usuario (Rol)</span>
+            </span>
+            <a href="login.html" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-md text-sm">
+                Cerrar Sesión
+            </a>
+        </div>
+    </header>
+
+    <div class="mx-auto bg-white p-8 rounded shadow">
+
+        <h1 class="text-2xl font-bold mb-6">Evolución Médica del Paciente</h1>
+
+        <div class="mb-6 grid grid-cols-3 gap-4">
+
+            <input class="border p-2 rounded" placeholder="Paciente">
+            <input class="border p-2 rounded" placeholder="Médico">
+            <input type="date" class="border p-2 rounded">
+
+        </div>
+
+        <textarea class="w-full border p-3 rounded h-32 mb-4"
+            placeholder="Describa la evolución del paciente...">
+        </textarea>
+
+        <button class="bg-green-500 text-white px-6 py-2 rounded mb-6">
+            Registrar Evolución
+        </button>
+
+        <a href="historiaClinica_paciente.html" class="bg-blue-500 text-white px-5 py-2 rounded">
+            Volver a Historia Clínica
+        </a>
+
+        <h2 class="text-xl font-semibold mb-4">Historial de Evoluciones</h2>
+
+        <table class="w-full border">
+
+            <thead class="bg-gray-200">
+                <tr>
+                    <th class="p-2 border">Fecha</th>
+                    <th class="p-2 border">Médico</th>
+                    <th class="p-2 border">Descripción</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="p-2 border">2025-03-10</td>
+                    <td class="p-2 border">Dr. Martínez</td>
+                    <td class="p-2 border">Paciente presenta mejoría en síntomas.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
